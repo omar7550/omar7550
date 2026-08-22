@@ -4,28 +4,15 @@ I'm an Electrical Engineering student at The City College of New York. My intere
 
 ## Areas of Interest
 
-- Software and data engineering in Python, C++, and SQL
-- Machine learning, forecasting, and scientific computing
-- Quantum computing and variational quantum algorithms
+- Software and data engineering
+- Applied machine learning and scientific computing
+- Quantum computing, with a specific interest in variational quantum algorithms, QPU execution optimizations, and noise/error modeling
 - Cloud infrastructure and production data pipelines
 - Agentic AI systems and LLM evaluation
-
-## Projects
-
-### modem-bench — agentic radio-receiver benchmark
-
-A physical-layer benchmark where an LLM agent writes its own DSP receiver from raw IQ samples — blind signal estimation inside a sandboxed environment, scored bit-exact against committed payloads.
-
-### agent-bridge — multi-agent orchestration control plane
-
-A control plane coordinating two AI coding agents through structured plan-debate, implementation handoff, and cross-audit workflows.
-
-## Technical Stack
 
 **Languages:** Python, C++, SQL
 **Frameworks/Libraries:** Django, NumPy, SciPy, scikit-learn, PyTorch, Qiskit
 **Cloud & Infrastructure:** Microsoft Azure, AWS, GCP, Docker, Git
-**Data & ML:** Oracle NetSuite, gradient-boosted models, forecasting
 
 ## Education
 
