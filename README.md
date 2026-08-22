@@ -1,6 +1,6 @@
 # Omar Mohamed
 
-I'm an Electrical Engineering student at The City College of New York. My interests are software and data engineering, machine learning, and quantum computing.
+I'm an Electrical Engineering student at The City College of New York. Currently working on software, AI, and quantum computing.
 
 ## Areas of Interest
 
