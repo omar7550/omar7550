@@ -13,7 +13,3 @@ I'm an Electrical Engineering student at The City College of New York. Currently
 **Languages:** Python, C++, SQL
 **Frameworks/Libraries:** Django, NumPy, SciPy, scikit-learn, PyTorch, Qiskit
 **Cloud & Infrastructure:** Microsoft Azure, AWS, GCP, Docker, Git
-
-## Education
-
-**The City College of New York (CUNY)** — B.E., Electrical Engineering, expected May 2027
