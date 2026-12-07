@@ -23,4 +23,4 @@ Open-source (MIT) explicit constructions, proofs, counterexamples, and determini
 | :--- | ---: | :--- |
 | [`quantum-exact-certificates`](https://github.com/omar7550/quantum-exact-certificates) | 7 | Zero-ancilla Clifford+$T$ synthesis, Quantum MaxCut Level-2 bounds, five-setting Bell & state-discrimination facets, Grothendieck $K_G(3)$ bound, quantum coloring value |
 | [`math-open-problems`](https://github.com/omar7550/math-open-problems) | 44 | Published open problems in combinatorics, extremal graph theory, algebraic combinatorics, and discrete geometry (exact integer & Lean 4 certificates) |
-| [`ml-optimization-frontiers`](https://github.com/omar7550/ml-optimization-frontiers) | 97 | Exact symbolic and rational PEP convergence-rate proofs, step-size frontiers (GD, SAG, Chambolle–Pock, Mirror-Prox, FPGM/PGM, quasi-Newton), and COLT open problems |
+| [`ml-optimization-frontiers`](https://github.com/omar7550/ml-optimization-frontiers) | 98 | Exact symbolic and rational PEP convergence-rate proofs, step-size frontiers (GD, SAG, Chambolle–Pock, Mirror-Prox, FPGM/PGM, quasi-Newton), and COLT open problems |
